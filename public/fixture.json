@@ -1,0 +1,114 @@
+{
+  "demo_label": "DEMO · SIMULATED DATA",
+  "fictional": true,
+  "schema_version": "0.1",
+  "artifact_type": "Example record export for design specification",
+  "not_generated_by_working_prototype": true,
+  "external_release_authorized": false,
+  "exported_at": null,
+  "organization": "Alderfield Pantry Demo",
+  "cases": [
+    {
+      "record_id": "REC-DEMO-001",
+      "case_id": "CASE-DEMO-FR350",
+      "change_id": "CHG-DEMO-014",
+      "product": "Morning Grain cereal",
+      "market": "France",
+      "language": "fr-FR",
+      "pack_size": "350 g",
+      "supplier": "Foldline Print Demo",
+      "source": {
+        "source_id": "COPY-FR-v8",
+        "source_version": 8,
+        "approved_at": "2026-11-12",
+        "locator": "Fictional source fixture: ingredient statement",
+        "rights": "Original synthetic test copy",
+        "data_permission": "Demo fixtures only"
+      },
+      "proof": {
+        "proof_id": "PRF-FR350-r3",
+        "version": "r3",
+        "returned_at": "2026-11-14",
+        "locator": "Fictional returned-proof fixture",
+        "region": "Ingredients panel; visual coordinates to be set when artwork is created"
+      },
+      "expected_text": "Ingrédients : avoine complète, sucre, huile de colza, sel.",
+      "observed_text": "Ingrédients : avoine complète, sucre, huile de tournesol, sel.",
+      "proposed_finding": "Returned ingredient wording differs from approved localized source",
+      "suggestion_origin": "Scripted demo finding, not a live AI model output",
+      "unresolved_gap": null,
+      "assigned_reviewer": "Mira Vale (fictional)",
+      "reviewer_role": "Packaging specialist",
+      "operator": "Rowan Ellis (fictional)",
+      "reviewed_decision": "Blocked for print release — simulated decision",
+      "rationale": "Returned proof retains the superseded oil wording. Request correction and re-review.",
+      "decision_at": "2026-11-15T10:00:00Z",
+      "decision_history": [
+        {
+          "actor": "Mira Vale (fictional)",
+          "action": "Confirm mismatch and mark blocked in demo",
+          "at": "2026-11-15T10:00:00Z"
+        }
+      ],
+      "next_action": "Request corrected proof from supplier — no message sent",
+      "record_status": "blocked_simulated",
+      "export_status": "example_record_prepared",
+      "external_release_authorized": false,
+      "demo_label": "DEMO · SIMULATED DATA",
+      "fictional": true,
+      "organization": "Alderfield Pantry Demo",
+      "sku": "DEMO-MG-fr-FR-350g",
+      "data_permission": "Demo fixtures only",
+      "exported_at": null,
+      "finding_type": "text_difference",
+      "mapping_basis": "Scripted product-language-size mapping; not a live extraction"
+    },
+    {
+      "record_id": "REC-DEMO-002",
+      "case_id": "CASE-DEMO-DE700",
+      "change_id": "CHG-DEMO-014",
+      "product": "Morning Grain cereal",
+      "market": "Germany",
+      "language": "de-DE",
+      "pack_size": "700 g",
+      "supplier": "Foldline Print Demo",
+      "source": null,
+      "proof": {
+        "proof_id": "PRF-DE700-r3",
+        "version": "r3",
+        "returned_at": "2026-11-14",
+        "locator": "Fictional returned-proof fixture"
+      },
+      "expected_text": null,
+      "observed_text": null,
+      "proposed_finding": "Unable to compare without the approved localized source",
+      "suggestion_origin": "Scripted missing-evidence condition",
+      "unresolved_gap": "Approved localized copy absent from this case packet",
+      "assigned_reviewer": "Mira Vale (fictional)",
+      "reviewer_role": "Packaging specialist",
+      "operator": "Rowan Ellis (fictional)",
+      "reviewed_decision": "Leave open — request approved copy",
+      "rationale": "No match or mismatch conclusion is supported by the available packet.",
+      "decision_at": "2026-11-15T10:05:00Z",
+      "decision_history": [
+        {
+          "actor": "Mira Vale (fictional)",
+          "action": "Leave open",
+          "at": "2026-11-15T10:05:00Z"
+        }
+      ],
+      "next_action": "Obtain approved localized source and re-run comparison",
+      "record_status": "unresolved",
+      "export_status": "example_record_prepared",
+      "external_release_authorized": false,
+      "demo_label": "DEMO · SIMULATED DATA",
+      "fictional": true,
+      "organization": "Alderfield Pantry Demo",
+      "sku": "DEMO-MG-de-DE-700g",
+      "data_permission": "Demo fixtures only",
+      "exported_at": null,
+      "finding_type": "missing_source",
+      "mapping_basis": "Applicable approved source mapping not established"
+    }
+  ]
+}

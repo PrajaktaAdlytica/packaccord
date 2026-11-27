@@ -1,0 +1,59 @@
+Requirement,Preserved meaning,Website or delivery destination,Status
+Buyer and pain,Packaging operations director; multi-market food/personal-care brand; late ingredient/claim/warning change; manual effort and reprint risk,"Home, Solutions, Evaluation",Specified; not implemented
+Existing tools,ManageArtworks multilingual workflow; GlobalVision approved content/artwork/print proof comparison,"Sources, Research notes",Specified; not implemented
+Adjacent alternatives,Artwork management; text/graphics comparison; specialist review; compare manual follow-up,"Evaluation protocol, Research notes",Specified; not implemented
+Acquisition,"Agencies, brand operations groups, print partners; show propagated vs missed change","Partner solution, Research notes",Specified; not implemented
+Four offers,ProofMap; Market Label Rules; Artwork Impact; Release History; ProofMap leads paid evaluation,"Navigation, Home, Platform, four module pages",Specified; not implemented
+Demo cue,"Fictional cereal ingredient amendment, six carton variants, localized stale line, specialist blocks release","Demo, ProofMap workbench",Specified; not implemented
+Demand commitment,"Paid comparison for one brand/change type; source copy, variants, returned proofs","Evaluation, Request pilot",Specified; not implemented
+Expansion,"One brand/agency → SKU, market, supplier; reusable source mappings","Artwork Impact, Research notes",Specified; not implemented
+Data barrier,Versioned source and historical proofs must be exportable; incumbent workflow exists,"Trust, Evaluation",Specified; not implemented
+Decision authority,Packaging/regulatory reviewers authorize release; preview cannot publish or determine compliance,"Trust, all demo states, export",Specified; not implemented
+Commercial barrier,Confirm signing owner and renewal owner,"Evaluation, simulated CRM",Specified; not implemented
+Evidence and gap,"Market references establish tools, not PackAccord fit; compare current process","Sources, Evaluation protocol",Specified; not implemented
+Research limits,"Fit, integrations, accuracy, pricing, commitments are hypotheses; fictional public preview","Home disclosure, Evaluation, Research notes",Specified; not implemented
+Tagline,Find which print proofs missed an approved packaging change.,"Home, ProofMap, Ad variant A",Specified; not implemented
+Basic info,PackAccord current brand; Consumer products; earlier CartonVerb/cartonverb.com; ProofMap initial module,"About, Research notes provenance",Specified; not implemented
+Domain statement,24 Nov 2026 historical no-registry-record claim; RDAP recheck; trademark pending,Research notes; pending verification,Specified; not implemented
+Portfolio distinction,A14 Tax Trestle and B41 Taxio handle tax records; CartonVerb/PackAccord handles artwork and copy before production,Research notes provenance,Specified; not implemented
+Vision,Help teams check final print files against approved information and locate corrections,About,Specified; not implemented
+Mission,"Document AI reads text/layout, maps sections to product/language source; missing/changed/misplaced suggestions; human confirms","About, Platform, ProofMap",Specified; not implemented
+Problem focus,Trace approved amendment across market variants and actual printer-returned proof,"Home, ProofMap",Specified; not implemented
+Solutions,"Intake, evidence comparison, review and handoff through four named modules","Platform, module pages",Specified; not implemented
+Target roles,Buyer; artwork coordinators/reviewers; print release coordinator operator,"Solutions, Evaluation, demo role labels",Specified; not implemented
+Deployment inputs,"Versioned approved copy, proofs and product/destination checks","Trust, module input sections",Specified; not implemented
+Pricing,Existing $30k annual hypothesis; brand license/SKU tiers; scope separately quoted; pilot price test,"Evaluation, pilot summary",Specified; not implemented
+Record requirements,"Source reference/date/version, suggestion, unresolved gap, assigned reviewer, decision, export status","Workbench, schema, sample export",Specified; not implemented
+Website experience,Homepage for buyer; module pages; how four connect; separate fictional and paid-pilot entry,Full IA,Specified; not implemented
+LinkedIn GTM,Short fictional decision teardown; invite workflow owner to compare past case,Research notes acquisition section,Specified; not implemented
+Million-dollar hypothesis,34 equivalent customers at $30k ≈ $1m ARR; validate price/count/renewal/implementation,Research notes economics,Specified; not implemented
+Strategic buyer,Artwork management or print workflow provider; later research,Research notes,Specified; not implemented
+MVP,Isolated read-only external preview; two cases; local reviewer decision; export,Demo routes,Specified; not implemented
+Validation site,Tagline; interactive evidence; four scoped offer cards; AI workflow; budget-owner pilot form; records/roles,"Home, Platform, Evaluation",Specified; not implemented
+Fake CRM,"Separate simulated account/workbench; buyer role, permissions, baseline, scope, next action",Demo buyer account,Specified; not implemented
+Validation journey,Offer → case → paid request → buyer/data → baseline/signed scope → comparison → buyer review,"IA journey, Evaluation",Specified; not implemented
+Screenshot content,"Two inputs, AI evidence, decision, unresolved/approval state; source panel and action",Workbench design/capture specification,Specified; not implemented
+Screenshot widths,"Real browser capture at 1440 and 390, same decision and legible metadata",Future QA capture gate,Specified; not implemented
+Demo rules,Invented orgs/IDs/dates/activities; DEMO · SIMULATED DATA through queue/record/export,"Fixture, schema, CRM, exports",Specified; not implemented
+Ads and traffic,Two messages; meetings/data permission/paid interest; spend and consent separate,"Research notes, event specification",Specified; not implemented
+Validation metric,"100 adjudicated proofs; missed material changes, false flags, review minutes; reviewer/rules/adverse outcomes/threshold agreed",Evaluation protocol,Specified; not implemented
+Build decision,"Funded budget owner, data authorization, named reviewer/protocol; fund alongside incumbent",Evaluation gate,Specified; not implemented
+Notion later,All 14 tracking fields from brief,Research notes field specification,Specified; not implemented
+Builder execution,"Concept page and separate walkthrough; consistent module names; one suggestion, uncertainty and reviewer action; visible scope/price/data","Home, demo, pilot intake",Specified; not implemented
+Required deliverables,"Hero/pilot CTA, four cards, synthetic case/source refs, schema, export, scorecard, captures, tracking",Mapped across IA and build gates,Specified; not implemented
+Homepage order,Hero → problem → suite → evidence → staff review → pilot/prerequisites → contact/privacy/sources,Homepage seven-chapter storyboard,Specified; not implemented
+Copyright,Original illustrations/UI/copy; cite market vendors; permitted sample assets; independent fictional branding,"Sources, asset register, QA",Specified; not implemented
+Waitlist/analytics,Work email/role/org/interest and explicit follow-up; offer/demo/reviewer/pilot/qualified events; no PII/case records,"Forms, event specification",Specified; not implemented
+Ad guidelines,A exact tagline; B annotated example; measured claims only after authorized comparison,Research notes acquisition,Specified; not implemented
+Push quality,Buyer/CTA; four modules; evidence/open/action; keyboard/mobile; fiction; price; authority,QA gate,Specified; not implemented
+Definition of done,Design-ready specification vs future working-browser demo; fictional export,Delivery section,Specified; not implemented
+Screenshot placeholder,Insert concept screenshot only after prototype built/captured; show case/evidence trail,ProofMap/Home media slots,Specified; not implemented
+Research/offer links,Sources for market references; product scopes; discovery comparison,"Sources, module pages, Evaluation",Specified; not implemented
+Employee handoff,"Principal case workbench shows evidence, role, next action, decision history in one case",Workbench layout,Specified; not implemented
+ProofMap definition,Links print-proof wording to source approved for that packaging file,ProofMap page,Specified; not implemented
+Market Label Rules definition,Required content/wording against specialist checklist per market,Market Label Rules page,Specified; not implemented
+Artwork Impact definition,Find packaging versions affected by approved information change,Artwork Impact page,Specified; not implemented
+Release History definition,Record approval for exact artwork version and printer release history,Release History page; simulated only in demo,Specified; not implemented
+Personal defaults,Branding first; logo/favicon; premium light styling; complete product/contact/auth/forms; no template marks,"Brand plan, full IA, QA/deployment",Specified; not implemented
+User commercial goal,Sell finished platform or business for $100k; separate from customer subscription price,"Sale handoff, research assumptions",Specified; not implemented
+Missing higher-priority inputs,Uploaded Markdown and video unavailable; must reconcile before final design sign-off,Draft status and next action,Specified; not implemented
