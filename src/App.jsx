@@ -447,7 +447,7 @@ function Home({ motion }) {
             ],
             [
               "How is the platform priced?",
-              "The research hypothesis is a $30,000 annual brand license with SKU-based scope. Pilot pricing and other modules require a separate quote. Pricing and demand remain unvalidated.",
+              "Annual brand licenses and pilots are quoted in CZK (Kč), based on SKU volume and agreed scope. Request a Czech koruna quote.",
             ],
           ].map((x) => (
             <details key={x[0]}>
@@ -1259,6 +1259,7 @@ export function App() {
         <div className="reading-progress" aria-hidden="true" />
       )}
       <div id="main">
+        <a className="funding-announcement" href="/news/packaccord-redqueen-funding"><span>COMPANY NEWS · 12. 1. 2026</span><strong>PackAccord announces USD 575,000 from RedQueen Fund</strong><span>Read the announcement ↗</span></a>
         {path === "/" ? (
           <Home motion={motion} />
         ) : path === "/demo/proofmap" ? (

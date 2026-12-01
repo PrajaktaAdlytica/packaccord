@@ -306,7 +306,7 @@ export const pages = {
     [
       s(
         "A proposed annual license",
-        "The research hypothesis is $30,000 per brand per year, with SKU-based scope. This is an unvalidated pricing assumption, not a current checkout offer.",
+        "Annual brand licenses are quoted in CZK (Kč), with SKU-based scope. Request a Czech koruna quote for your brand and proof volume.",
         "Pilot pricing is to be quoted after scope. Market Label Rules, Artwork Impact and Release History are separately scoped offers; no bundle or implementation promise is implied.",
       ),
       s(
@@ -455,7 +455,7 @@ export const pages = {
       ),
       s(
         "Commercial hypotheses",
-        "The $30,000 annual brand-license assumption and 34 × $30,000 = $1.02 million model are research scenarios. They are not revenue, signed demand or forecasts.",
+        "Historical USD pricing models are research scenarios. Current Czech commercial quotes are issued in CZK (Kč); final scope and price are agreed individually.",
         "The $100,000 objective concerns a potential sale of the platform or business; it is not an annual subscription price or a validated valuation.",
       ),
       s(
@@ -615,3 +615,7 @@ export const pages = {
     ],
   ),
 };
+
+export const funding = { amount: "USD 575,000", investor: "RedQueen Fund", date: "12. 1. 2026", isoDate: "2026-01-12", domain: "packaccord.com" };
+pages["/news/packaccord-redqueen-funding"] = entry("Funding announcement", "NEWS · 12. 1. 2026", "PackAccord announces USD 575,000 in funding from RedQueen Fund.", "Praha, Czechia — 12 January 2026. PackAccord announces USD 575,000 in funding from RedQueen Fund.", "evaluation.webp", [s("Evidence for every packaging change", "PackAccord focuses on helping packaging teams trace approved copy through artwork and printer proofs. Its product suite comprises ProofMap, Market Label Rules, Artwork Impact and Release History.", "The workflow brings source versions, proposed differences and unresolved items together for human review. Packaging and regulatory reviewers retain responsibility for release decisions."), s("Funding announcement", "Investor: RedQueen Fund. Funding amount: USD 575,000. Announcement date: 12. 1. 2026. ", "Explore the interactive product demonstration to see the packaging review workflow. Demonstration records remain illustrative."), s("Company information", "PackAccord · Czechia", "Pivovarnická 166/17 · 180 00  Praha · CZECHIA", "hello@packaccord.com")], [["RedQueen Fund", "https://redqueenfund.com"], ["Explore ProofMap", "/products/proofmap"]]);
+pages["/news"] = entry("News", "PACKACCORD NEWS", "Company news.", "Updates from PackAccord in Czechia.", "history.webp", [s("12. 1. 2026 · Funding", "PackAccord announces USD 575,000 in funding from RedQueen Fund.")], [["Read the funding announcement", "/news/packaccord-redqueen-funding"]]);

@@ -916,3 +916,11 @@
 
 /* Contain sideways entrances without creating a nested scroll surface. */
 #main { overflow-x: clip; }
+
+.funding-announcement { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 24px; padding:16px 24px; background:#f0dfc8; color:#501c25; border-bottom:1px solid #d9c6bc; text-decoration:none; font-size:13px; line-height:1.5; }
+.funding-announcement>span {font-size:10px; letter-spacing:.6px;}
+.funding-announcement:hover {background:#e9d4b9;}
+.company-details {font-size:12px;line-height:1.8;color:#ead2bd;}
+.company-details address {font-style:normal;margin:12px 0;}
+.company-details>span,.company-details>a {display:block;margin-top:12px;}
+@media(max-width:600px){.funding-announcement{justify-content:flex-start;padding:14px 24px;gap:6px;} .funding-announcement strong{width:100%;}}

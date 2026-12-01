@@ -392,6 +392,7 @@ export function Footer({ motion, setMotion, modules }) {
             Concept preview · fictional data
           </span>
         </div>
+        <div className="company-details"><strong>PackAccord · Czechia</strong><address>Pivovarnická 166/17<br />180 00  Praha<br />CZECHIA</address><span aria-disabled="true">hello@packaccord.com</span><a href="/news">News &amp; announcements ↗</a></div>
         <nav aria-label="Footer products">
           <h3>The platform</h3>
           {modules.map((m, i) => (
